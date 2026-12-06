@@ -92,7 +92,7 @@ With a passage you can check the answer. Without one, you cannot, which is why C
 
 The *Text Generator* has a **backend** (Ollama or Hugging Face), the settings from section 13.3, and a **prompt template**. With no input, the template is the prompt and it runs once. With a corpus connected, it runs once per passage, and `{Passage}` is replaced by that passage's text.
 
-> 💡 Ollama must be running and `phi4-mini` must be pulled (`ollama pull phi4-mini`) before you start 13C. The first time you use `gpt2`, it is downloaded (about 0.5 GB).
+> 💡 Ollama must be running and `phi4-mini` must be pulled (`ollama pull phi4-mini`) before you start 13C. If you have not installed Ollama yet, follow the steps in [section 14.2](#running-a-model-on-your-computer-with-ollama) first. The first time you use `gpt2`, it is downloaded (about 0.5 GB).
 
 ![The question-answering workflow for exercises 13A–13C](13-workflow-overview.png)
 

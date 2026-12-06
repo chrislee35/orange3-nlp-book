@@ -36,25 +36,17 @@ By the end of this course, students will:
 
 ---
 
-## Instructor Information
-
-**Instructor Name**  
-Email: [instructor@example.com]  
-Office Hours: [Day and Time]
-
----
-
 ## Course Requirements
 
 - **Prerequisites**: Basic understanding of data science concepts, generally in tandem with classroom instruction.
-- **Tools**: Orange Data Mining (Version 3.x), Python, and additional NLP packages as needed.
-- **Software**: All exercises are designed to be run in Orange, with custom widgets provided for advanced NLP tasks. For the LLM portions, a system or server capable of running Ollama with the phi4-mini model is required.
+- **Tools**: Orange Data Mining (Version 3.x) with the **Text** (Orange3-Text) and **orange3-nlp** add-ons. Chapter 2 explains how to install them.
+- **Language models**: Chapters 13 to 15 use [Ollama](https://ollama.com/download) with the `phi4-mini` model (about 2.5 GB), running on your own computer. Chapter 14 explains the setup.
 
 ---
 
 ## Acknowledgments
 
-This course content was developed with the support of [Institution Name] and the Orange Data Mining community.
+This course content was developed with the support of the Orange Data Mining community.
 
 ## Authors
 

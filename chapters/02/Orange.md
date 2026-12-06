@@ -34,7 +34,7 @@ After the restart, a **Text Mining** section appears in the widget toolbox on th
 
 > ⚠️ If a widget such as *Word Cloud* shows an error about a *WebView* or *WebEngine*, the Python package `PyQtWebEngine` is missing. Install it into the same Python that runs Orange. The standard installer already includes it.
 
-Language models (Chapters 13 to 15) run in a separate program called **Ollama**, which is installed in Chapter 14. You do not need it yet.
+Language models (Chapters 13 to 15) run in a separate program called **Ollama**, whose installation is described in section 14.2. You do not need it until exercise 13C.
 
 ---
 
